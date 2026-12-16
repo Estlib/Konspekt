@@ -1,0 +1,61 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="kWHIhDSSPFy44lPkz8cm">
+    <mxGraphModel dx="491" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3Y_AktTZwEvEXGyq3OcR-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;labelBackgroundColor=light-dark(#FFFFFF,#454545);" value="vooskeem programmile mis liidab kaks arvu kokku ja kuvab kasutajale selle tulemuse" vertex="1">
+          <mxGeometry height="30" width="120" x="70" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="3Y_AktTZwEvEXGyq3OcR-4" edge="1" parent="1" source="3Y_AktTZwEvEXGyq3OcR-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="3Y_AktTZwEvEXGyq3OcR-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3Y_AktTZwEvEXGyq3OcR-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;" value="Algus" vertex="1">
+          <mxGeometry height="40" width="120" x="280" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="3Y_AktTZwEvEXGyq3OcR-6" edge="1" parent="1" source="3Y_AktTZwEvEXGyq3OcR-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="3Y_AktTZwEvEXGyq3OcR-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3Y_AktTZwEvEXGyq3OcR-3" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#f8cecc;gradientColor=#ea6b66;strokeColor=#b85450;" value="Tekita täisarvu andmetüüpi muutuja &quot;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 217, 102));&quot;&gt;arv1&lt;/span&gt;&quot; kus väärtus on hetkel 0" vertex="1">
+          <mxGeometry height="60" width="200" x="240" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="3Y_AktTZwEvEXGyq3OcR-8" edge="1" parent="1" source="3Y_AktTZwEvEXGyq3OcR-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="3Y_AktTZwEvEXGyq3OcR-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3Y_AktTZwEvEXGyq3OcR-5" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#f8cecc;gradientColor=#ea6b66;strokeColor=#b85450;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Tekita täisarvu andmetüüpi muutuja &quot;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(151, 208, 119));&quot;&gt;arv2&lt;/span&gt;&quot; kus väärtus on hetkel 0&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="200" x="240" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="3Y_AktTZwEvEXGyq3OcR-10" edge="1" parent="1" source="3Y_AktTZwEvEXGyq3OcR-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="3Y_AktTZwEvEXGyq3OcR-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3Y_AktTZwEvEXGyq3OcR-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcd28;gradientColor=#ffa500;strokeColor=#d79b00;" value="Oota kuni kasutaja sisestab muutujasse &quot;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 217, 102));&quot;&gt;arv1&lt;/span&gt;&quot; arvväärtuse." vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="3Y_AktTZwEvEXGyq3OcR-12" edge="1" parent="1" source="3Y_AktTZwEvEXGyq3OcR-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="3Y_AktTZwEvEXGyq3OcR-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3Y_AktTZwEvEXGyq3OcR-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcd28;gradientColor=#ffa500;strokeColor=#d79b00;" value="Oota kuni kasutaja sisestab muutujasse &quot;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(151, 208, 119));&quot;&gt;arv2&lt;/span&gt;&quot; arvväärtuse." vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="3Y_AktTZwEvEXGyq3OcR-14" edge="1" parent="1" source="3Y_AktTZwEvEXGyq3OcR-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="3Y_AktTZwEvEXGyq3OcR-13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3Y_AktTZwEvEXGyq3OcR-11" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#f8cecc;gradientColor=#ea6b66;strokeColor=#b85450;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Tekita täisarvu andmetüüpi muutuja &quot;&lt;span style=&quot;color: light-dark(rgb(255, 255, 255), rgb(255, 255, 255));&quot;&gt;summa&lt;/span&gt;&quot; kus väärtus on muutujate &quot;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 217, 102));&quot;&gt;arv1&lt;/span&gt;&quot; ja &quot;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(151, 208, 119));&quot;&gt;arv2&lt;/span&gt;&quot; liidetud tulemus&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="200" x="240" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="3Y_AktTZwEvEXGyq3OcR-16" edge="1" parent="1" source="3Y_AktTZwEvEXGyq3OcR-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="3Y_AktTZwEvEXGyq3OcR-15" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3Y_AktTZwEvEXGyq3OcR-13" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#f8cecc;gradientColor=#ea6b66;strokeColor=#b85450;" value="Kuva kasutajale muutuja &quot;summa&quot; väärtus koos sõnumiga &quot;Liitmistehte tulemus on: &quot;&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="200" x="240" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="3Y_AktTZwEvEXGyq3OcR-15" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;" value="Lõpp" vertex="1">
+          <mxGeometry height="40" width="120" x="280" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="3Y_AktTZwEvEXGyq3OcR-17" parent="1" style="triangle;whiteSpace=wrap;html=1;shapeInside=1;" value="" vertex="1">
+          <mxGeometry height="80" width="60" x="130" y="690" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
